@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+tokens
+*.log
+*.session.data.json
+whatsapp-sessions
+.wwebjs_auth
+.wwebjs_cache
